@@ -8,8 +8,21 @@ I like systems where correctness is checkable: rules enforced in the database, a
 
 ## What I work on
 
-- **At work:** architecture and delivery of a group's internal platform: a custom OpenID Connect single sign-on service with back-channel logout, a document and records system, a guest management system, offline-signed licensing and signed releases. More than 3,000 automated tests across the three systems. The source is private, so each has a public showcase with the write-up, screenshots and a live demo (below).
+- **At work:** architecture and delivery of a group's internal platform: a custom OpenID Connect single sign-on service with back-channel logout, a document and records system, a guest management system, offline-signed licensing and signed releases. More than 3,000 automated tests across the three systems. The source is private, so each has a public showcase with the write-up, screenshots and a live demo, and a company-neutral edition of the code that is public (below).
 - **In the open:** the repositories below.
+
+## Company-neutral editions (public source)
+
+The same code as the internal platform with the company's names and data removed. Each edition is brought level with the source by one script, and runs its own tests in CI.
+
+| Edition | What it is |
+| --- | --- |
+| [sso-saas](https://github.com/DawitBK/sso-saas) | OpenID Connect identity provider with an admin console, app launcher, licensing and a token bridge for systems that own their sessions. |
+| [dms-saas](https://github.com/DawitBK/dms-saas) | Document and records management: approvals, e-signing, retention, encrypted storage, a disaster-recovery runbook. |
+| [gms-saas](https://github.com/DawitBK/gms-saas) | Guest and visitor management: approvals, escalation, door-access credentials, notifications. |
+| [saas-platform](https://github.com/DawitBK/saas-platform) | Runs the three systems and four product apps together on one machine with Docker Compose: one door on loopback, restart policies and tests that keep the pieces in step. [Architecture](https://github.com/DawitBK/saas-platform/blob/main/docs/ARCHITECTURE.md). |
+
+Three technical notes read from that code, each ending with what the design does not give you: [single sign-on for a system that owns its sessions](https://github.com/DawitBK/saas-platform/blob/main/docs/articles/sso-for-a-system-that-owns-its-sessions.md), [a licence check that cannot lock you out](https://github.com/DawitBK/saas-platform/blob/main/docs/articles/licensing-that-never-deletes-data.md) and [restoring a system whose files are encrypted](https://github.com/DawitBK/saas-platform/blob/main/docs/articles/restoring-a-system-with-encrypted-files.md).
 
 ## Platform showcases (source private, access on request)
 
