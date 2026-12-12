@@ -1,6 +1,6 @@
 # Dawit Bayou Kassie
 
-Senior full-stack engineer and solutions architect in Addis Ababa, Ethiopia. Four-plus years building production systems: multi-tenant SaaS, enterprise internal platforms and central identity. Strongest in Node.js, NestJS, TypeScript and PostgreSQL. I build teams as well as systems, and I teach agentic, AI-assisted development.
+Senior full-stack engineer and solutions architect in Addis Ababa, Ethiopia. Four years building production systems: multi-tenant SaaS, enterprise internal platforms and central identity. Strongest in Node.js, NestJS, TypeScript and PostgreSQL. I build teams as well as systems, and I teach agentic, AI-assisted development.
 
 I like systems where correctness is checkable: rules enforced in the database, a test that proves each guarantee, and runbooks an operations team can follow.
 
