@@ -1,6 +1,6 @@
 # Dawit Bayou Kassie
 
-Senior full-stack engineer and solutions architect in Addis Ababa, Ethiopia. Three-plus years building production systems: multi-tenant SaaS, enterprise internal platforms and central identity. Strongest in Node.js, NestJS, TypeScript and PostgreSQL, and I build teams as well as systems: I trained my company's developers in a modern TypeScript stack and in agentic, AI-assisted development, and moved the company to Claude, from finance to the CEO.
+Senior full-stack engineer and solutions architect in Addis Ababa, Ethiopia. Three-plus years building production systems: multi-tenant SaaS, enterprise internal platforms and central identity. Strongest in Node.js, NestJS, TypeScript and PostgreSQL. I build teams as well as systems, and I teach agentic, AI-assisted development.
 
 I like systems where correctness is checkable: rules enforced in the database, a test that proves each guarantee, and runbooks an operations team can follow.
 
@@ -8,8 +8,8 @@ I like systems where correctness is checkable: rules enforced in the database, a
 
 ## What I work on
 
-- **At work:** architecture and delivery of a group's internal platform: a custom OpenID Connect single sign-on service with back-channel logout, a document and records system, a guest management system, offline-signed licensing and signed releases. More than 4,000 automated tests across the three systems (1,032, 2,118 and 862). I also designed KUP, the group integration programme, and the point-of-sale and e-invoice integration with Dynamics 365 is in progress under my technical lead. The source is private, so each has a public showcase with the write-up, screenshots and a live demo, and a company-neutral edition of the code that is public (below).
-- **Teaching and AI:** six developers trained in Node, Express, NestJS, React, Next.js and PostgreSQL, then in agentic development, context and prompt engineering, token management, loop engineering, RAG system design and local models (Ollama, LM Studio); written rules for AI coding tools that forbid claiming success without running the code; 79 training files and eight recorded guides.
+- **At work:** I lead architecture and delivery of a group's internal platform: a custom OpenID Connect single sign-on service with back-channel logout, a document and records system, a guest management system, a social media governance platform, offline-signed licensing and signed releases. The three production systems carry more than 4,000 automated tests (1,032, 2,118 and 862). I also designed KUP, the group integration programme, and I am the technical lead on the point-of-sale and e-invoice integration with Dynamics 365, which is in progress. The source is private, so each system has a public showcase with the write-up, screenshots and a live demo, and a company-neutral edition of the code that is public (below).
+- **Teaching and AI:** the department's six developers were copying code out of a public chatbot, so I trained them in Node, Express, NestJS, React, Next.js and PostgreSQL, and then in agentic development, context and prompt engineering, token management, loop engineering, RAG system design and local models (Ollama, LM Studio). I moved the company to Claude, from the finance director and the CTO to the CEO, wrote the rules our AI coding tools work under (never claim success without running the code), and wrote 79 training files and eight recorded guides.
 - **In the open:** the repositories below.
 
 ## Company-neutral editions (public source)
